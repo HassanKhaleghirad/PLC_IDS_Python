@@ -1,0 +1,27 @@
+
+{
+  "device": "Siemens_LOGO",
+  "plc_ip": "192.168.0.3",
+  "reader_ip": "192.168.0.4",
+
+  "interface": "10",
+  "capture_filter": "tcp port 102",
+
+  "allowed_db_numbers": [1],
+  "allow_write": false,
+
+  "hec_url": "http://127.0.0.1:8088/services/collector/event",
+  "hec_token": "9ffefe80-fcc5-4ee4-be2c-53285d70156f",
+  "hec_index": "security_logs",
+  "hec_sourcetype": "plc:s7comm:ids",
+
+  "hec_batch_size": 20,
+  "hec_flush_seconds": 2,
+  "hec_timeout_seconds": 8,
+
+  "spool_file": "spool/hec_failed.jsonl",
+  "log_file": "logs/plc_s7_ids.log",
+  "log_level": "DEBUG",
+  "include_data_hex": false,
+  "max_data_hex_bytes": 64
+}

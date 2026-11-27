@@ -1,0 +1,11 @@
+{
+  "splunk": {
+    "enabled": true,
+    "url": "http://127.0.0.1:8088/services/collector/event",
+    "token": "YOUR_NEW_HEC_TOKEN",
+    "index": "security_logs",
+    "sourcetype": "plc:s7comm:ids",
+    "verify_ssl": false,
+    "timeout": 5
+  }
+}
